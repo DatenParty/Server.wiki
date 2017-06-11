@@ -14,7 +14,7 @@ Die JSON mit den Nachrichten ist erreichbar auf verschiedenen Wegen.
     public class API {
         public API() {
             try {
-                final String url = "http://datenparty.org:5001/api";
+                final String url = "http://api.datenparty.org";
                 URLConnection connection = new URL(url).openConnection();
                 String encoding = connection.getContentEncoding();
                 encoding = encoding == null ? "UTF-8" : encoding;
